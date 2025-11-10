@@ -1,0 +1,28 @@
+# Windows system files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Diagnostic reports
+report*.html
+report*.txt
+
+# VS Code directories
+.vscode/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.log
