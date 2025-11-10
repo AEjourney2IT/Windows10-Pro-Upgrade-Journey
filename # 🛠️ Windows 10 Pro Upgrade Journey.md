@@ -51,7 +51,3 @@ Even with the Pro edition installed, activation still required manual key entry.
 - Confirm edition selection early to avoid redundant upgrades.
 - Build a reusable checklist for BIOS setup, boot order, and activation flow.
 
-
-This format is clean, semantic, and ready for GitHub — whether you're publishing it as a README, a project log, or part of a restoration series. Want help turning this into a repo structure with folders for scripts, screenshots, or symbolic device naming?
-
-
